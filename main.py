@@ -1,6 +1,15 @@
 """Entry for make.fun competition u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b.
 
 Writes one short warm letter to /output/entry.txt (gate: 700 characters).
+
+Why this letter: the first crypto mistake feels like shame, so
+the letter starts by naming that feeling instead of lecturing.
+Tuition reframes the loss as something bought rather than wasted.
+Position sizing is the one lesson worth keeping, because it turns
+being wrong from a disaster into a boring event. Writing down the
+belief and the outcome stops the memory from rewriting both.
+Food, sleep and company come before any chart. Warmth first,
+advice second, and no market prediction anywhere.
 """
 import os
 
